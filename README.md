@@ -21,3 +21,14 @@ Turn-based strategy game where you don't get to pick the actions you take but ha
 <li><strong>Music</strong> - <a href="https://www.instagram.com/doup_loa_plus/">Jaedan Calladine</a></li>
 <li><strong>Sound Effects</strong> - <a href="https://freesound.org/people/n_audioman/sounds/325477/" target="_blank">ego down/whimper</a>, <a href="https://freesound.org/people/Planman/sounds/208111/" target="_blank">action poof</a>,&nbsp;<a href="https://www.instagram.com/noxsounddesign/" target="_blank">Damien Combe/Nox Sound Design</a> (everything else)</li>
 </ul>
+
+## Open Web Arcade build
+
+This fork is the source of the hosted copy at https://openwebarcade.com/games/the-adventures-of-the-heroic-fox. The game is unchanged. `The Adventures of the Heroic Fox/export_presets.cfg` adds an `HTML5` export preset. Build with Godot 3.6.3 (standard, non-Mono) and its web (non-threaded) export templates:
+
+```
+godot --path "The Adventures of the Heroic Fox" --editor --quit
+godot --path "The Adventures of the Heroic Fox" --export "HTML5" dist/index.html
+```
+
+Original game by Krasimir Balchev (https://github.com/krasi070/Game-Off-2022), CC0.
