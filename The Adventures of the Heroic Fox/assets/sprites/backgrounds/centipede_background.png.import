@@ -15,7 +15,7 @@ dest_files=[ "res://.import/centipede_background.png-16b564e2291fbd56dc6cff8254b
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

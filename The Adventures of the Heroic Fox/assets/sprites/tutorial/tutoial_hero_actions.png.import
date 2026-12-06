@@ -15,7 +15,7 @@ dest_files=[ "res://.import/tutoial_hero_actions.png-c40d0e694925f5816d7ac4e1386
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

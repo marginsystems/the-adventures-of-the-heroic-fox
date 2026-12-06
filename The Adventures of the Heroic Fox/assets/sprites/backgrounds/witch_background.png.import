@@ -15,7 +15,7 @@ dest_files=[ "res://.import/witch_background.png-ce6337ab3091b9c1381f17017e97424
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

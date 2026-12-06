@@ -15,7 +15,7 @@ dest_files=[ "res://.import/textbox.png-25e5a932579b387013d1f8dcc2a61790.stex" ]
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

@@ -15,7 +15,7 @@ dest_files=[ "res://.import/hero_portrait.png-d4b5c211b5b6451ff8b570b89f35fa66.s
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

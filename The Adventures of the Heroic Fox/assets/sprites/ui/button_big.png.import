@@ -15,7 +15,7 @@ dest_files=[ "res://.import/button_big.png-94811eb65089c8de62a15d48c8e53a6b.stex
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

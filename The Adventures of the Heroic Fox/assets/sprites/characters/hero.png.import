@@ -15,7 +15,7 @@ dest_files=[ "res://.import/hero.png-8027e51eb4de7876c648b7bf49af1e52.stex" ]
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

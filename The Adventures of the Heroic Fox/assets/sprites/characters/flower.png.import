@@ -15,7 +15,7 @@ dest_files=[ "res://.import/flower.png-a7f3d0077e1efa3fd2174ab6a5087077.stex" ]
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

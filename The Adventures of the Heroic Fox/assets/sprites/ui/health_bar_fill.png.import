@@ -15,7 +15,7 @@ dest_files=[ "res://.import/health_bar_fill.png-123f3702392e9723be380d76560871a4
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

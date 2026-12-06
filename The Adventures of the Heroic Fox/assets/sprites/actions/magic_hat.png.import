@@ -15,7 +15,7 @@ dest_files=[ "res://.import/magic_hat.png-14d84d1241a40ac3af4dfa3bb357691c.stex"
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

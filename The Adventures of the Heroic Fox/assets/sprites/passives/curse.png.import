@@ -15,7 +15,7 @@ dest_files=[ "res://.import/curse.png-48a5dc70e33d5183e5d001e31fd3acca.stex" ]
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

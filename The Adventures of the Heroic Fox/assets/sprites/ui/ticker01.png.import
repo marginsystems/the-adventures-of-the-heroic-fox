@@ -15,7 +15,7 @@ dest_files=[ "res://.import/ticker01.png-b9a19ba4d29689c72c2d86cac8096084.stex" 
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

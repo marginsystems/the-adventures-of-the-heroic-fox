@@ -15,7 +15,7 @@ dest_files=[ "res://.import/main_menu_foreground.png-f6a3de104c84416a773fff4efa2
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

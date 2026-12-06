@@ -15,7 +15,7 @@ dest_files=[ "res://.import/cursor_select.png-b2033bde0c6d0ed5b19aa8ac8895e590.s
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

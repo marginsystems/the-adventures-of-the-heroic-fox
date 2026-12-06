@@ -15,7 +15,7 @@ dest_files=[ "res://.import/squire_portrait.png-16a6b402ea4a8454ecff875a36534f6e
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

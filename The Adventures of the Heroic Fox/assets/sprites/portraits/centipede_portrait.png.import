@@ -15,7 +15,7 @@ dest_files=[ "res://.import/centipede_portrait.png-19b83de31a594b5f192efcda23ca7
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

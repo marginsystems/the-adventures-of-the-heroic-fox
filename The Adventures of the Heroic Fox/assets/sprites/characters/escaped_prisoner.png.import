@@ -15,7 +15,7 @@ dest_files=[ "res://.import/escaped_prisoner.png-5cef569b9d64d7f2a13fde1e99d5606
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

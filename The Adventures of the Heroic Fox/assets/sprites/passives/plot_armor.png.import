@@ -15,7 +15,7 @@ dest_files=[ "res://.import/plot_armor.png-7154b80a3758e4c8bf19da2c76972426.stex
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

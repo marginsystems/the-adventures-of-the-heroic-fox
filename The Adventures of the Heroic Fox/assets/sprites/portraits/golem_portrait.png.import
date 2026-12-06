@@ -15,7 +15,7 @@ dest_files=[ "res://.import/golem_portrait.png-b7c46559a3c8ee314d7e57b7d9b385b2.
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

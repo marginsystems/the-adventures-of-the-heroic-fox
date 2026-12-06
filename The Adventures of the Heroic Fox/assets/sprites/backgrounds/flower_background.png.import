@@ -15,7 +15,7 @@ dest_files=[ "res://.import/flower_background.png-95b1028bed22ef4420011461bf250b
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

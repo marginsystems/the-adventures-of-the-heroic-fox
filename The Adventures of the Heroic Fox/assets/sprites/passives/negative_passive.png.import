@@ -15,7 +15,7 @@ dest_files=[ "res://.import/negative_passive.png-9b2d4fc4a498492b2f3593b932a8c77
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

@@ -15,7 +15,7 @@ dest_files=[ "res://.import/flywave.png-d2c25efa725a0e70e1cf633e1f25e72d.stex" ]
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

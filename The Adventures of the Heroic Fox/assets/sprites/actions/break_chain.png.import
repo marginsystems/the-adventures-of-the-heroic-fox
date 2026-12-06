@@ -15,7 +15,7 @@ dest_files=[ "res://.import/break_chain.png-46bfd00298ed400fce40ed6c09cfefb1.ste
 [params]
 
 compress/mode=1
-compress/lossy_quality=0.85
+compress/lossy_quality=0.92
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0
