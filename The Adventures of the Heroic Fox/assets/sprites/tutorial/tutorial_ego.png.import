@@ -14,8 +14,8 @@ dest_files=[ "res://.import/tutorial_ego.png-a436484b0d8a90c2721b5f6fcb49b1ae.st
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

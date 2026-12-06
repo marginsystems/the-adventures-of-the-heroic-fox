@@ -14,8 +14,8 @@ dest_files=[ "res://.import/lizard_background.png-4c21e7cd6ecc88d19fe65c80f0aaff
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

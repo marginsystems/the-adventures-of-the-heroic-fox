@@ -14,8 +14,8 @@ dest_files=[ "res://.import/circle.png-55575b1b2beb8671dd5e1d8d6fd8eb2b.stex" ]
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

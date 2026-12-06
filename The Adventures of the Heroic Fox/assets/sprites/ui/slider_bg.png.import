@@ -14,8 +14,8 @@ dest_files=[ "res://.import/slider_bg.png-27b197d5a57fba6cd1af002afd30445a.stex"
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

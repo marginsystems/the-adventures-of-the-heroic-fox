@@ -14,8 +14,8 @@ dest_files=[ "res://.import/poison.png-7864858e640515b9b293c6abba1aa97f.stex" ]
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

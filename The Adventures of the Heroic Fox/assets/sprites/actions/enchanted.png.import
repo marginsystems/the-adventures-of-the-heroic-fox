@@ -14,8 +14,8 @@ dest_files=[ "res://.import/enchanted.png-40d3e94bb7ed4bbbcac184c6dc85d886.stex"
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

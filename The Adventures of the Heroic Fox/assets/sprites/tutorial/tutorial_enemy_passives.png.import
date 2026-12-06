@@ -14,8 +14,8 @@ dest_files=[ "res://.import/tutorial_enemy_passives.png-4f14b3fd2c9d1c83e3b31d9c
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

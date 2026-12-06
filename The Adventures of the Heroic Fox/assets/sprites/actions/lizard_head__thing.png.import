@@ -14,8 +14,8 @@ dest_files=[ "res://.import/lizard_head__thing.png-4e956c45a922cc237c190205e9e6e
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

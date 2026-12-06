@@ -14,8 +14,8 @@ dest_files=[ "res://.import/lizard.png-1f15fb7c2de4ef3b332153c347926619.stex" ]
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

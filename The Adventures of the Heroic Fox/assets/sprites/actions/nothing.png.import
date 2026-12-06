@@ -14,8 +14,8 @@ dest_files=[ "res://.import/nothing.png-0819e6ba284ba5e4a81febf412f2202f.stex" ]
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

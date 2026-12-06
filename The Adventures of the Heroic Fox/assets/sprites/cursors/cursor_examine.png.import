@@ -14,8 +14,8 @@ dest_files=[ "res://.import/cursor_examine.png-4b3bbc29bed92f338a76f1d69fef9f73.
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

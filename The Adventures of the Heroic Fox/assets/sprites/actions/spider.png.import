@@ -14,8 +14,8 @@ dest_files=[ "res://.import/spider.png-22d42dc2cd3a0c937e1adea33100f0e7.stex" ]
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

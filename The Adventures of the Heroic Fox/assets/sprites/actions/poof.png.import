@@ -14,8 +14,8 @@ dest_files=[ "res://.import/poof.png-71b3df72eeec180c45166e8c1536b8b4.stex" ]
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0

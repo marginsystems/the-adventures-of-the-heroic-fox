@@ -14,8 +14,8 @@ dest_files=[ "res://.import/claw.png-88c4745bc0511a6b5f63df90cf47f518.stex" ]
 
 [params]
 
-compress/mode=0
-compress/lossy_quality=0.7
+compress/mode=1
+compress/lossy_quality=0.85
 compress/hdr_mode=0
 compress/bptc_ldr=0
 compress/normal_map=0
