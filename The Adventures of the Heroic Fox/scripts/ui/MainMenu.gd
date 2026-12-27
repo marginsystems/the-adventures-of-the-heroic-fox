@@ -13,6 +13,9 @@ onready var options_button: TextureButton = $ButtonContainer/OptionsButton
 onready var quit_button: TextureButton = $ButtonContainer/QuitButton
 
 func _ready() -> void:
+	if TouchControls.enabled:
+		$Label.hide()
+		quit_button.hide()
 	Mouse.move_with_mouse = background
 	OptionsLayer.can_pause = false
 	start_journey_button.connect("pressed", self, "_start_journey_button_pressed")

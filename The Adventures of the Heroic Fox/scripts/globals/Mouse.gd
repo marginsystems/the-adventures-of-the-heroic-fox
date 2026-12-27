@@ -36,6 +36,13 @@ func _physics_process(_delta: float) -> void:
 
 func _input(event: InputEvent) -> void:
 	if is_active and event.is_action_released("left_click"):
+		# A complete tap can arrive between physics frames, with no prior hover.
+		# Resolve the release itself in world space before dispatching the click.
+		if event is InputEventMouseButton:
+			var point = get_canvas_transform().affine_inverse().xform(event.position)
+			_check_for_passive_hover(point)
+			_check_for_action_hover(point)
+			_check_for_bubble_hover(point)
 		emit_signal("left_clicked")
 		if is_instance_valid(hovering_over_action):
 			emit_signal("clicked_action", hovering_over_action)
@@ -51,9 +58,8 @@ func set_move_with_mouse(obj: Node2D) -> void:
 		obj_original_pos = move_with_mouse.position
 
 
-func _check_for_bubble_hover() -> void:
+func _check_for_bubble_hover(mouse_pos = get_global_mouse_position()) -> void:
 	var space = get_world_2d().direct_space_state
-	var mouse_pos = get_global_mouse_position()
 	var col_arr: Array = space.intersect_point(
 		mouse_pos, 1, [], 0x000001000, false, true)
 	if not is_hovering_over_bubble and col_arr and col_arr[0].collider.get_parent().visible:
@@ -64,9 +70,8 @@ func _check_for_bubble_hover() -> void:
 		emit_signal("exited_bubble")
 
 
-func _check_for_action_hover() -> void:
+func _check_for_action_hover(mouse_pos = get_global_mouse_position()) -> void:
 	var space = get_world_2d().direct_space_state
-	var mouse_pos = get_global_mouse_position()
 	var col_arr: Array = space.intersect_point(
 		mouse_pos, 1, [], 0x00000010, false, true)
 	if col_arr:
@@ -91,9 +96,8 @@ func _handle_action_collision(col_arr: Array) -> void:
 			emit_signal("hovered_action", collided_with)
 
 
-func _check_for_passive_hover() -> void:
+func _check_for_passive_hover(mouse_pos = get_global_mouse_position()) -> void:
 	var space = get_world_2d().direct_space_state
-	var mouse_pos = get_global_mouse_position()
 	var col_arr: Array = space.intersect_point(
 		mouse_pos, 1, [], 0x00000100, false, true)
 	if col_arr:

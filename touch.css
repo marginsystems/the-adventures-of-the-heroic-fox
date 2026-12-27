@@ -1,0 +1,115 @@
+#fox-touch {
+	position: fixed;
+	inset: 0;
+	display: grid;
+	grid-template-rows: minmax(0, 1fr) min(56.25vw, 100vh) minmax(0, 1fr);
+	pointer-events: none;
+	font: 600 16px/1.28 system-ui, sans-serif;
+	color: #fff3ce;
+	-webkit-text-size-adjust: 100%;
+	-webkit-user-select: none;
+	user-select: none;
+	-webkit-tap-highlight-color: transparent;
+}
+#fox-touch * { box-sizing: border-box; }
+#fox-touch :is(header, footer) {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: clamp(6px, 1.3vh, 14px);
+	background: radial-gradient(ellipse at bottom, #432830, #1e1722);
+	padding: 8px max(12px, env(safe-area-inset-left));
+}
+#fox-touch header { padding-top: max(10px, env(safe-area-inset-top)); }
+#fox-touch footer {
+	grid-row: 3;
+	background: radial-gradient(ellipse at top, #432830, #1e1722);
+	padding-bottom: max(10px, env(safe-area-inset-bottom));
+	border-top: 2px solid #805036;
+}
+#fox-touch :is(p, h1, strong, small) { margin: 0; max-width: 36rem; text-wrap: balance; }
+#fox-touch h1 { font: italic 900 clamp(40px, 12vw, 76px)/1 Georgia, serif; text-shadow: 1px 4px #8b3519; }
+#fox-touch small { font-size: 13px; color: #ffc585; }
+#fox-touch strong { font: bold 21px Georgia, serif; text-transform: capitalize; color: #ffc585; }
+#fox-touch .heading, #fox-touch .tools, #fox-touch .speed {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	width: min(100%, 480px);
+}
+#fox-touch .heading { flex-direction: row-reverse; justify-content: space-between; }
+#fox-touch .heading strong:only-child { margin: 0 auto; }
+#fox-touch .heading:empty { display: none; }
+#fox-touch .speed { justify-content: center; }
+#fox-touch .tools { order: 2; }
+#fox-touch button {
+	pointer-events: auto;
+	touch-action: manipulation;
+	padding: 5px 10px;
+	color: #fff3ce;
+	background: #61372d;
+	border: 1px solid #b67952;
+	border-radius: 11px;
+	box-shadow: 0 3px #1a1018;
+	min-height: 44px;
+	min-width: 44px;
+	font: inherit;
+	font-weight: 700;
+}
+#fox-touch .tools button { flex: 1; }
+#fox-touch .tools .main { flex-grow: 1.5; color: #301614; background: #ffb053; border-color: #ffe4a0; }
+#fox-touch button:disabled { opacity: 0.52; }
+#fox-touch button:active:not(:disabled) { transform: translateY(2px); box-shadow: none; }
+#fox-touch[data-view=dialogue] p { text-align: left; font-size: clamp(14px, 2.2vh, 19px); font-weight: 500; }
+#fox-touch[data-view=choice] span { display: block; margin-top: 4px; font-weight: 500; font-size: 13px; }
+#fox-touch .board { width: min(100%, 480px); text-align: left; }
+#fox-touch .board small { display: block; margin: 3px 0; line-height: 1; }
+#fox-touch .moves { display: grid; gap: 4px; }
+#fox-touch .moves > * {
+	display: grid;
+	place-content: center;
+	gap: 2px;
+	min-width: 0;
+	padding: 3px 0;
+	background: #503136;
+	font-size: clamp(10px, 3.1vw, 14px);
+	line-height: 1.12;
+	text-align: center;
+	overflow-wrap: anywhere;
+	text-transform: capitalize;
+	border-radius: 8px;
+}
+#fox-touch[data-view=battle] .moves { min-height: 42px; }
+#fox-touch .moves button { min-height: clamp(44px, 7vh, 62px); background: #693d30; }
+#fox-touch button[aria-pressed=true] { border-color: #ffcf72; outline: 2px solid #ffcf72; background: #95401c; }
+#fox-touch .shape-0 { color: #ffe881; }
+#fox-touch .shape-1 { color: #ffa38e; }
+#fox-touch .shape-2 { color: #77dacf; }
+@media (max-aspect-ratio: 1/1) and (max-height: 650px) {
+	#fox-touch :is(header, footer) { gap: 5px; font-size: 14px; }
+	#fox-touch strong { font-size: 17px; }
+}
+@media (max-height: 660px) and (orientation: portrait) {
+	#fox-touch .moves > * { font-size: 10px; }
+	#fox-touch .board small { margin: 1px 0; }
+	#fox-touch .tools button { min-height: 40px; }
+}
+@media (min-aspect-ratio: 3/4), (max-height: 540px) {
+	#fox-touch { display: block; }
+	#fox-touch :is(header, footer) {
+		background: none;
+		border: 0;
+		position: absolute;
+		right: max(8px, env(safe-area-inset-right));
+		padding: 0;
+	}
+	#fox-touch header { top: 5px; }
+	#fox-touch footer { bottom: max(8px, env(safe-area-inset-bottom)); }
+	#fox-touch :is(header, footer) :is(strong, small, p, h1, .board, .speed),
+	#fox-touch:is([data-view=menu], [data-view=settings]) { display: none; }
+	#fox-touch .tools button { flex: auto; font-size: 14px; }
+	#fox-touch[data-view=choice] .tools { max-width: 70vw; }
+	#fox-touch[data-view=dialogue] [data-press=next] { display: none; }
+	#fox-touch[data-view=dialogue] footer { bottom: auto; top: 5px; right: calc(100px + env(safe-area-inset-right)); }
+}

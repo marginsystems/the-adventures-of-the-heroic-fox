@@ -23,23 +23,19 @@ func run(_delta: float) -> void:
 
 
 func _input(event: InputEvent) -> void:
-	if not obj.is_active:
+	if event.is_action_pressed("left_click"):
+		advance()
+
+
+func advance() -> void:
+	if not obj.is_active or fsm.state_curr != self or not can_proceed:
 		return
-	if fsm.state_curr == fsm.states.Finished and \
-		event.is_action_pressed("left_click") and \
-		can_proceed:
-			AudioController.play_ui_sound(AudioController.TEXTBOX_CLICK_SOUND)
-			if obj.entry_queue.empty():
-				fsm.state_next = fsm.states.Preparation
-				#obj.textbox.mouse_filter = Control.MOUSE_FILTER_PASS
-				#get_tree().paused = false
-				obj.set_name("")
-				obj.set_portrait(null)
-				# Add slight delay
-				yield(get_tree().create_timer(0.05), "timeout")
-				obj.emit_signal("finished")
-			else:
-				fsm.state_next = fsm.states.Reading
+	can_proceed = false
+	AudioController.play_ui_sound(AudioController.TEXTBOX_CLICK_SOUND)
+	if obj.entry_queue.empty():
+		_pressed_skip()
+	else:
+		fsm.state_next = fsm.states.Reading
 
 
 func _timer_timeout() -> void:

@@ -18,6 +18,11 @@ func on_enter() -> void:
 		else:
 			# By default hides tutorial background
 			obj.set_tutorial_background()
+		if TouchControls.enabled:
+			# Touch readers see the complete line on the phone, one tap per line.
+			obj.body.visible_characters = -1
+			fsm.state_next = fsm.states.Finished
+			return
 		obj.tween = create_tween()
 		obj.tween.connect("finished", self, "_tween_finished")
 		obj.tween.tween_property(
@@ -36,7 +41,7 @@ func run(_delta: float) -> void:
 
 
 func _input(event: InputEvent) -> void:
-	if not obj.is_active:
+	if not obj.is_active or TouchControls.enabled:
 		return
 	if fsm.state_curr == fsm.states.Reading and \
 		event.is_action_pressed("left_click") and\

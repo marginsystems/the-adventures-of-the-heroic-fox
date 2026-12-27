@@ -18,7 +18,9 @@ var curr_cursor_type: int
 onready var sprite: Sprite = $Sprite
 
 func _ready() -> void:
+	is_browser_version = is_browser_version or OS.get_name() == "HTML5"
 	if is_browser_version:
+		sprite.show()
 		Input.mouse_mode = Input.MOUSE_MODE_HIDDEN
 	else:
 		sprite.hide()
@@ -44,6 +46,10 @@ func set_cursor(type: int) -> void:
 
 
 func update_cursor() -> void:
+	# The web sprite scales with the viewport, even before the window has a size.
+	if is_browser_version:
+		sprite.texture = curr_texture
+		return
 	var current_window_size: Vector2 = OS.window_size
 	var scale_multiple: float = min(
 		current_window_size.x / base_window_size.x, 
@@ -52,14 +58,11 @@ func update_cursor() -> void:
 	var image: Image = curr_texture.get_data()
 
 	image.resize(
-		base_cursor_size.x * scale_multiple, 
-		base_cursor_size.y * scale_multiple, 
+		max(1, int(base_cursor_size.x * scale_multiple)),
+		max(1, int(base_cursor_size.y * scale_multiple)),
 		Image.INTERPOLATE_BILINEAR)
 	texture.create_from_image(image)
-	if is_browser_version:
-		sprite.texture = curr_texture
-	else:
-		Input.set_custom_mouse_cursor(texture, Input.CURSOR_ARROW)
+	Input.set_custom_mouse_cursor(texture, Input.CURSOR_ARROW)
 
 
 func _screen_resized() -> void:

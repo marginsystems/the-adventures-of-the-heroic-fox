@@ -24,11 +24,20 @@ Turn-based strategy game where you don't get to pick the actions you take but ha
 
 ## Open Web Arcade build
 
-This fork is the source of the hosted copy at https://openwebarcade.com/games/the-adventures-of-the-heroic-fox. The game is unchanged. `The Adventures of the Heroic Fox/export_presets.cfg` adds an `HTML5` export preset. Build with Godot 3.6.3 (standard, non-Mono) and its web (non-threaded) export templates:
+This fork is the source of the hosted copy at https://openwebarcade.com/games/the-adventures-of-the-heroic-fox. The sprite imports use WebP quality 0.92 for this edition.
 
+### Play on a phone
+
+Tap **Begin journey**, then tap the game or **Continue** to advance a line. **Skip scene** moves directly to the next scene. In portrait, the bottom panel shows the enemy plan above the hero's moves. Tap two hero moves to swap them, then **Play turn** to fight. **Undo** reverses a swap, and **Pause** opens the speed control. In landscape you can tap the moves and the squire's speech bubble on the stage. Desktop mouse and keyboard controls still work.
+
+### Export for the web
+
+Use Godot 3.6.3 standard (non-Mono) with the matching non-threaded web export template. From the repository root, run
+
+```sh
+sh export-web.sh
 ```
-godot --path "The Adventures of the Heroic Fox" --editor --quit
-godot --path "The Adventures of the Heroic Fox" --export "HTML5" dist/index.html
-```
+
+Set `GODOT` to the executable path if it is not named `godot`. Serve `dist/game/` over HTTP or zip its contents with `index.html` at the root. Use the script for every release so the HTML5 preset's `touch.js` and `touch.css` files and the game credits accompany the engine files. An editor-only export omits the two browser files.
 
 Original game by Krasimir Balchev (https://github.com/krasi070/Game-Off-2022), CC0.

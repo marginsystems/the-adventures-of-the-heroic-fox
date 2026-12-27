@@ -6,7 +6,7 @@ const ON_HOVER_SCALE: float = 1.2
 const HOVER_ANIM_DURATION: float = 0.05
 
 const MESSAGE_DISPLAY_DURATION: float = 5.0
-const DEFAULT_MESSAGE: String = "click here when ready"
+const DEFAULT_MESSAGE: String = "ready to fight?"
 const MOOD_DOWN_MESSAGE: String = "oh no, the hero's mood is down"
 const SWAP_MESSAGE: String = "maybe we should swap those two"
 

@@ -34,8 +34,8 @@ var action_tutorial: Array = [
 var undo_and_speed_tutorial: Array = [
 	Helper.to_entry("Squire", "(Alas, I sometimes too make mistakes)"),
 	Helper.to_entry("Squire", "(We can't all be heroes after all)"),
-	Helper.to_entry("Squire", "(When that happens, I can undo the swaps I did that turn, along with the ego hit I dealt the hero, with the (U) button)"),
-	Helper.to_entry("Squire", "(I also now remember that if a battle was dragging on for too long, I could increase the battle speed from the (P)ause menu)"),
+	Helper.to_entry("Squire", "(When that happens, I can undo the swaps I did that turn, along with the ego hit I dealt the hero, with Undo (U))"),
+	Helper.to_entry("Squire", "(I also now remember that if a battle was dragging on for too long, I could increase the battle speed from the Pause (P) menu)"),
 	Helper.to_entry("Squire", "(Hope I don't forget these things again, I don't want to be a liability to the hero)"),
 	Helper.to_entry("Squire", "(Hmm... Now that I look at the hero's plan for this turn, it looks pretty good)"),
 	Helper.to_entry("Squire", "(I should encourage his plan by leaving it as is!)"),

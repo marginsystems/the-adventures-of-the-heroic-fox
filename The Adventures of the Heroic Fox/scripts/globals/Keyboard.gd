@@ -18,11 +18,16 @@ func _input(event: InputEvent) -> void:
 		return
 	if event.is_action_pressed("undo"):
 		emit_signal("pressed_undo")
-	if event.is_action_pressed("pause") and OptionsLayer.can_pause:
+	if event.is_action_pressed("pause"):
+		toggle_pause()
+	if event.is_action_pressed("skip") and not get_tree().paused:
+		emit_signal("pressed_skip")
+
+
+func toggle_pause() -> void:
+	if is_active and OptionsLayer.can_pause:
 		OptionsLayer.show_pause()
 		OptionsLayer.visible = not OptionsLayer.visible
 		get_tree().paused = OptionsLayer.visible
 		if not OptionsLayer.visible:
 			CursorManager.set_cursor(Enums.CURSOR_TYPE.DEFAULT)
-	if event.is_action_pressed("skip"):
-		emit_signal("pressed_skip")
